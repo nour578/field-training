@@ -1,0 +1,2 @@
+﻿OK rows=2
+NO sc.student_course_id in SQL

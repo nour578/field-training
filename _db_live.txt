@@ -1,0 +1,12 @@
+Field	Type	Null	Key	Default	Extra
+request_id	int(11)	NO	PRI	NULL	auto_increment
+student_id	int(11)	NO	MUL	NULL	
+company_id	int(11)	NO	MUL	NULL	
+opportunity_id	int(11)	YES	MUL	NULL	
+supervisor_id	int(11)	YES	MUL	NULL	
+status	enum('pending','approved','rejected','completed','cancelled')	NO	MUL	pending	
+application_date	date	NO		NULL	
+decision_date	date	YES		NULL	
+notes	text	YES		NULL	
+created_at	timestamp	NO		current_timestamp()	
+updated_at	timestamp	NO		current_timestamp()	on update current_timestamp()

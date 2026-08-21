@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /field-training-system/public/
+    
+    # منع الوصول للملفات المخفية
+    RewriteRule ^\.|^\. - [F,L]
+    
+    # توجيه أي رابط لا يشير لملف أو مجلد حقيقي إلى ملف index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+
+    
+</IfModule>

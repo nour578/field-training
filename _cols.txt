@@ -1,0 +1,9 @@
+﻿enrollment_id	int(11)	NO	PRI	NULL	auto_increment
+student_id	int(11)	NO	MUL	NULL	
+course_id	int(11)	NO		NULL	
+semester_id	int(11)	YES		NULL	
+semester	varchar(50)	YES		NULL	
+enrollment_date	timestamp	NO		current_timestamp()	
+status	enum('active','completed','dropped')	YES		active	
+final_grade	decimal(5,2)	YES		NULL	
+grade_letter	varchar(5)	YES		NULL	

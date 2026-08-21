@@ -1,0 +1,32 @@
+{
+    "name": "alaqsa/field-training-system",
+    "description": "Smart Field Training Management System - Al-Aqsa University",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ola Ayman Saad",
+            "email": "ola.saad@student.alaqsa.edu.ps"
+        }
+    ],
+    "require": {
+        "php": ">=8.2.0",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Helpers/functions.php"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}

@@ -1,0 +1,13 @@
+﻿OK: student_courses PK = enrollment_id
+OK: no student_course_id column (expected)
+OK: AdmissionController has no sc.student_course_id
+OK: admission enrollment query works, rows=2
+OK: Auth::companyId exists
+OK: user 4 => company_id=11
+OK: company 11: scoped_students=0 (all_students=15)
+OK: user 51 => company_id=10
+OK: company 10: scoped_students=0 (all_students=15)
+OK: reports() does not count all students
+OK: InstitutionController has company_id filters
+
+ALL CHECKS PASSED
